@@ -193,4 +193,12 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0322-coin-change) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
