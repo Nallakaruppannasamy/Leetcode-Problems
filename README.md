@@ -83,6 +83,7 @@
 | [0091-decode-ways](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0097-interleaving-string) |
 | [0409-longest-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0409-longest-palindrome) |
+| [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Simulation
@@ -117,6 +118,7 @@
 | [0322-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0446-arithmetic-slices-ii-subsequence) |
+| [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [0629-k-inverse-pairs-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0629-k-inverse-pairs-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -142,6 +144,7 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 ## Binary Tree
 |  |
 | ------- |
@@ -223,6 +226,7 @@
 | ------- |
 | [0322-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 ## Knapsack Problem
 |  |
 | ------- |
