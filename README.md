@@ -52,6 +52,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0010-regular-expression-matching) |
 ## Sliding Window
 |  |
 | ------- |
@@ -63,6 +64,7 @@
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0010-regular-expression-matching) |
 | [0091-decode-ways](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0091-decode-ways) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -85,6 +87,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0010-regular-expression-matching) |
 | [0070-climbing-stairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0091-decode-ways) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
