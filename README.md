@@ -13,6 +13,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0135-candy](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0135-candy) |
+| [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0321-create-maximum-number](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0321-create-maximum-number) |
@@ -31,6 +32,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0409-longest-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0409-longest-palindrome) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
@@ -115,6 +117,7 @@
 | [0015-3sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0018-4sum) |
+| [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0455-assign-cookies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0561-array-partition) |
@@ -178,6 +181,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0561-array-partition](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0561-array-partition) |
 ## Quicksort
 |  |
@@ -227,8 +231,13 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 ## Manacher
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
