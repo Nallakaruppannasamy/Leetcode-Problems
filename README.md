@@ -56,6 +56,7 @@
 | [0258-add-digits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0441-arranging-coins](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2235-add-two-integers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3360-stone-removal-game) |
@@ -174,6 +175,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 ## Enumeration
 |  |
 | ------- |
@@ -196,6 +198,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0441-arranging-coins](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 ## Counting Sort
 |  |
 | ------- |
@@ -280,4 +283,24 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
