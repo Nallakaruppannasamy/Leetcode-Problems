@@ -75,6 +75,7 @@
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2235-add-two-integers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2235-add-two-integers) |
+| [2579-count-total-number-of-colored-cells](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2579-count-total-number-of-colored-cells) |
 | [3360-stone-removal-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3360-stone-removal-game) |
 ## Recursion
 |  |
