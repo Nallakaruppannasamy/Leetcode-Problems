@@ -74,6 +74,7 @@
 | [1071-greatest-common-divisor-of-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1837-sum-of-digits-in-base-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1837-sum-of-digits-in-base-k) |
 | [2235-add-two-integers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2235-add-two-integers) |
 | [2579-count-total-number-of-colored-cells](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2579-count-total-number-of-colored-cells) |
 | [2849-determine-if-a-cell-is-reachable-at-a-given-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2849-determine-if-a-cell-is-reachable-at-a-given-time) |
