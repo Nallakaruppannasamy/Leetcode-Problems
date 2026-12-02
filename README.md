@@ -76,6 +76,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1837-sum-of-digits-in-base-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1837-sum-of-digits-in-base-k) |
 | [2235-add-two-integers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2413-smallest-even-multiple) |
 | [2579-count-total-number-of-colored-cells](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2579-count-total-number-of-colored-cells) |
 | [2849-determine-if-a-cell-is-reachable-at-a-given-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2849-determine-if-a-cell-is-reachable-at-a-given-time) |
 | [3360-stone-removal-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3360-stone-removal-game) |
@@ -211,6 +212,7 @@
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+| [2413-smallest-even-multiple](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2413-smallest-even-multiple) |
 ## Enumeration
 |  |
 | ------- |
