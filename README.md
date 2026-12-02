@@ -43,6 +43,7 @@
 | [0001-two-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0355-design-twitter](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0355-design-twitter) |
@@ -63,6 +64,7 @@
 | [0007-reverse-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0258-add-digits) |
@@ -98,6 +100,7 @@
 | [0008-string-to-integer-atoi](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0091-decode-ways](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0097-interleaving-string) |
 | [0409-longest-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0409-longest-palindrome) |
