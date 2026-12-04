@@ -44,6 +44,7 @@
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -63,6 +64,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
 ## Linked List
 |  |
 | ------- |
@@ -236,6 +238,7 @@
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
 ## Number Theory
 |  |
 | ------- |
@@ -399,6 +402,7 @@
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
 ## Ordered Set
 |  |
 | ------- |
