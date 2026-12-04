@@ -31,6 +31,7 @@
 | [0561-array-partition](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0704-binary-search) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0941-valid-mountain-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0941-valid-mountain-array) |
@@ -115,6 +116,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0239-sliding-window-maximum) |
+| [0643-maximum-average-subarray-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
