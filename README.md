@@ -28,6 +28,7 @@
 | [0447-number-of-boomerangs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0447-number-of-boomerangs) |
 | [0455-assign-cookies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0485-max-consecutive-ones) |
+| [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0561-array-partition](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -66,6 +67,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0447-number-of-boomerangs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0447-number-of-boomerangs) |
 | [0519-random-flip-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0519-random-flip-matrix) |
+| [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
@@ -93,6 +95,7 @@
 | [0441-arranging-coins](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0447-number-of-boomerangs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0447-number-of-boomerangs) |
 | [0519-random-flip-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0519-random-flip-matrix) |
+| [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
@@ -128,6 +131,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 ## String
@@ -463,4 +467,8 @@
 | ------- |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
