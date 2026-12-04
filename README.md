@@ -27,6 +27,7 @@
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0447-number-of-boomerangs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0447-number-of-boomerangs) |
 | [0455-assign-cookies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
