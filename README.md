@@ -63,6 +63,7 @@
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0355-design-twitter](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0355-design-twitter) |
 | [0409-longest-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0409-longest-palindrome) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0447-number-of-boomerangs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0447-number-of-boomerangs) |
 | [0519-random-flip-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0519-random-flip-matrix) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
@@ -118,6 +119,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0239-sliding-window-maximum) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
@@ -145,6 +147,7 @@
 | [0125-valid-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0409-longest-palindrome) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [0649-dota2-senate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
