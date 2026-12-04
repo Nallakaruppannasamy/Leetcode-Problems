@@ -41,6 +41,7 @@
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -64,6 +65,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
 ## Linked List
@@ -237,6 +239,7 @@
 | [0649-dota2-senate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
@@ -278,6 +281,7 @@
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0561-array-partition](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0561-array-partition) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Quicksort
 |  |
 | ------- |
