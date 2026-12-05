@@ -51,6 +51,7 @@
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
+| [3592-inverse-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3592-inverse-coin-change) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -222,6 +223,7 @@
 | [0838-push-dominoes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0838-push-dominoes) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3592-inverse-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3592-inverse-coin-change) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
 |  |
