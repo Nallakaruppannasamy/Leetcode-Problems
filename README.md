@@ -213,6 +213,7 @@
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [0629-k-inverse-pairs-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0629-k-inverse-pairs-array) |
+| [0790-domino-and-tromino-tiling](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0790-domino-and-tromino-tiling) |
 | [0838-push-dominoes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0838-push-dominoes) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
