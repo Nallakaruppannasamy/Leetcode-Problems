@@ -173,6 +173,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1768-merge-strings-alternately](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -359,6 +360,7 @@
 | [0234-palindrome-linked-list](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0321-create-maximum-number](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0321-create-maximum-number) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
