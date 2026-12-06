@@ -48,6 +48,7 @@
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [2057-smallest-index-with-equal-value](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2057-smallest-index-with-equal-value) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
@@ -260,6 +261,7 @@
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -390,6 +392,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 ## Design
 |  |
 | ------- |
@@ -515,4 +518,16 @@
 |  |
 | ------- |
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
