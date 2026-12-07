@@ -507,6 +507,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Data Stream
 |  |
@@ -553,4 +554,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Backtracking
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
