@@ -47,6 +47,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
+| [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [2057-smallest-index-with-equal-value](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2057-smallest-index-with-equal-value) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
@@ -434,6 +435,7 @@
 | [0048-rotate-image](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0048-rotate-image) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0741-cherry-pickup](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0741-cherry-pickup) |
+| [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
