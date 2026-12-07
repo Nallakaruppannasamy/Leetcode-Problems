@@ -165,6 +165,7 @@
 | [0012-integer-to-roman](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
@@ -221,6 +222,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0010-regular-expression-matching) |
+| [0022-generate-parentheses](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0072-edit-distance) |
@@ -557,5 +559,10 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0022-generate-parentheses) |
 | [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
