@@ -44,6 +44,7 @@
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
@@ -437,6 +438,7 @@
 | [0048-rotate-image](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0048-rotate-image) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0741-cherry-pickup](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0741-cherry-pickup) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Directed Acyclic Graph
