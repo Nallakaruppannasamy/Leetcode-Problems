@@ -288,6 +288,7 @@
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
@@ -402,6 +403,7 @@
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -417,6 +419,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -425,6 +428,7 @@
 | [0997-find-the-town-judge](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1791-find-center-of-star-graph) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 ## Design
