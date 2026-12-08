@@ -64,6 +64,7 @@
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3592-inverse-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3592-inverse-coin-change) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -431,6 +432,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Design
 |  |
 | ------- |
@@ -469,6 +471,7 @@
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2428-maximum-sum-of-an-hourglass) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
