@@ -68,6 +68,7 @@
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3592-inverse-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3592-inverse-coin-change) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -342,6 +343,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Primality Test
 |  |
 | ------- |
@@ -547,6 +549,7 @@
 | ------- |
 | [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Data Stream
 |  |
 | ------- |
