@@ -59,6 +59,7 @@
 | [2057-smallest-index-with-equal-value](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2057-smallest-index-with-equal-value) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
@@ -95,6 +96,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
+| [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
@@ -195,6 +197,7 @@
 | [1768-merge-strings-alternately](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
@@ -592,4 +595,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0022-generate-parentheses) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
