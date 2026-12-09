@@ -312,6 +312,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [3310-remove-methods-from-project](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
 |  |
 | ------- |
@@ -433,6 +434,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
+| [3310-remove-methods-from-project](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3310-remove-methods-from-project) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -464,6 +466,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [3310-remove-methods-from-project](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3310-remove-methods-from-project) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Design
 |  |
