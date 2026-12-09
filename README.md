@@ -23,6 +23,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0135-candy](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0135-candy) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
@@ -295,6 +296,7 @@
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
@@ -411,6 +413,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
@@ -433,6 +436,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
@@ -479,6 +483,7 @@
 | [0048-rotate-image](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
+| [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0741-cherry-pickup](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0741-cherry-pickup) |
