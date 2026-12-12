@@ -68,6 +68,7 @@
 | [2057-smallest-index-with-equal-value](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2057-smallest-index-with-equal-value) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
@@ -110,6 +111,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
+| [2295-replace-elements-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
@@ -224,6 +226,7 @@
 | [0059-spiral-matrix-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
