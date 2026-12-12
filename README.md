@@ -474,6 +474,7 @@
 | [0841-keys-and-rooms](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
@@ -530,6 +531,7 @@
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Quickselect
 |  |
 | ------- |
