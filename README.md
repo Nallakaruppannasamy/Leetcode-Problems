@@ -75,6 +75,7 @@
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3592-inverse-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3592-inverse-coin-change) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -149,6 +150,7 @@
 | [2806-account-balance-after-rounded-purchase](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2806-account-balance-after-rounded-purchase) |
 | [2849-determine-if-a-cell-is-reachable-at-a-given-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2849-determine-if-a-cell-is-reachable-at-a-given-time) |
 | [3360-stone-removal-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -291,6 +293,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Tree
 |  |
@@ -344,6 +347,7 @@
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
