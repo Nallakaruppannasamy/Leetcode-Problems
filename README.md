@@ -301,6 +301,7 @@
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 ## Depth-First Search
@@ -311,6 +312,7 @@
 | [0133-clone-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0207-course-schedule) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
@@ -333,6 +335,7 @@
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
 ## DP on Trees
 |  |
@@ -700,4 +703,16 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
