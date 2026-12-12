@@ -326,6 +326,7 @@
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0841-keys-and-rooms) |
@@ -420,6 +421,7 @@
 | [0295-find-median-from-data-stream](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0355-design-twitter) |
+| [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
@@ -459,6 +461,7 @@
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0841-keys-and-rooms) |
@@ -498,6 +501,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0547-number-of-provinces](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0841-keys-and-rooms) |
@@ -707,6 +711,7 @@
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Search Tree
 |  |
@@ -720,4 +725,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
