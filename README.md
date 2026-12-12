@@ -51,6 +51,7 @@
 | [0704-binary-search](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0741-cherry-pickup) |
+| [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0941-valid-mountain-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0941-valid-mountain-array) |
 | [0994-rotting-oranges](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0994-rotting-oranges) |
@@ -329,6 +330,7 @@
 | [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
+| [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -464,6 +466,7 @@
 | [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
+| [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
@@ -489,6 +492,7 @@
 | [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
+| [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
@@ -556,6 +560,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0741-cherry-pickup) |
+| [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
 | [0994-rotting-oranges](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
