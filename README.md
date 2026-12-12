@@ -319,6 +319,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [3310-remove-methods-from-project](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3310-remove-methods-from-project) |
 | [3528-unit-conversion-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3528-unit-conversion-i) |
 ## Binary Tree
@@ -477,6 +478,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [3310-remove-methods-from-project](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3310-remove-methods-from-project) |
 | [3528-unit-conversion-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3528-unit-conversion-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
