@@ -114,6 +114,7 @@
 | [0076-minimum-window-substring](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0133-clone-graph) |
+| [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
@@ -143,6 +144,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0002-add-two-numbers) |
 | [0023-merge-k-sorted-lists](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
+| [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
 | [0234-palindrome-linked-list](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0355-design-twitter](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0355-design-twitter) |
 ## Math
@@ -587,6 +589,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
 | [0295-find-median-from-data-stream](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0355-design-twitter) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
@@ -834,4 +837,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
