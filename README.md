@@ -120,6 +120,7 @@
 | [0519-random-flip-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0525-contiguous-array) |
+| [0567-permutation-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0997-find-the-town-judge](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0997-find-the-town-judge) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
@@ -183,6 +184,7 @@
 | [0220-contains-duplicate-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0220-contains-duplicate-iii) |
 | [0239-sliding-window-maximum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1425-constrained-subsequence-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1425-constrained-subsequence-sum) |
@@ -225,6 +227,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
+| [0567-permutation-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0649-dota2-senate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [0838-push-dominoes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0838-push-dominoes) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -268,6 +271,7 @@
 | [0295-find-median-from-data-stream](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0321-create-maximum-number](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0321-create-maximum-number) |
 | [0455-assign-cookies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0455-assign-cookies) |
+| [0567-permutation-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0838-push-dominoes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0838-push-dominoes) |
 | [1768-merge-strings-alternately](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
