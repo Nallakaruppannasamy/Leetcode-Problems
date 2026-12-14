@@ -21,6 +21,7 @@
 | [0054-spiral-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
+| [0078-subsets](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -694,6 +695,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0078-subsets) |
 | [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
@@ -756,6 +758,7 @@
 | [0040-combination-sum-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0047-permutations-ii) |
+| [0078-subsets](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
