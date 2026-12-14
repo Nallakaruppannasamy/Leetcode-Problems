@@ -21,6 +21,7 @@
 | [0054-spiral-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
@@ -484,6 +485,7 @@
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0234-palindrome-linked-list](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0321-create-maximum-number](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0321-create-maximum-number) |
 | [0735-asteroid-collision](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0735-asteroid-collision) |
@@ -495,6 +497,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0321-create-maximum-number](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0321-create-maximum-number) |
 | [0853-car-fleet](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0907-sum-of-subarray-minimums) |
@@ -709,6 +712,7 @@
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0239-sliding-window-maximum) |
 ## Geometry
 |  |
