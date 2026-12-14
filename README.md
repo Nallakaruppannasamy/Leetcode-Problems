@@ -29,6 +29,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0164-maximum-gap](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
@@ -116,6 +117,7 @@
 | [0076-minimum-window-substring](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0133-clone-graph) |
+| [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
@@ -230,6 +232,7 @@
 | [0091-decode-ways](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
@@ -304,6 +307,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0213-house-robber-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0312-burst-balloons) |
@@ -495,6 +499,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Stack
 |  |
@@ -710,6 +715,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -854,4 +860,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0300-longest-increasing-subsequence) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
