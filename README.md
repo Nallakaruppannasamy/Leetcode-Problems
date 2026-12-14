@@ -31,6 +31,7 @@
 | [0130-surrounded-regions](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
+| [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0164-maximum-gap](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
@@ -120,6 +121,7 @@
 | [0133-clone-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
@@ -162,6 +164,7 @@
 | [0013-roman-to-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0070-climbing-stairs) |
+| [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0441-arranging-coins](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0441-arranging-coins) |
@@ -678,11 +681,13 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
@@ -746,6 +751,7 @@
 ## Geometry
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 ## Pigeonhole Principle
