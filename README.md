@@ -74,6 +74,7 @@
 | [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1584-min-cost-to-connect-all-points) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2057-smallest-index-with-equal-value) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
@@ -227,6 +228,7 @@
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1768-merge-strings-alternately](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
@@ -322,6 +324,7 @@
 | [0950-reveal-cards-in-increasing-order](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Tree
@@ -452,6 +455,7 @@
 | [1425-constrained-subsequence-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1425-constrained-subsequence-sum) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Memoization
@@ -566,6 +570,7 @@
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Manacher
 |  |
 | ------- |
@@ -612,6 +617,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Combinatorics
 |  |
 | ------- |
