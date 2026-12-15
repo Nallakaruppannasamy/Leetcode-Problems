@@ -87,6 +87,7 @@
 | [1584-min-cost-to-connect-all-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1584-min-cost-to-connect-all-points) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2057-smallest-index-with-equal-value](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2057-smallest-index-with-equal-value) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
@@ -398,6 +399,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [3310-remove-methods-from-project](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3310-remove-methods-from-project) |
@@ -552,6 +554,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3310-remove-methods-from-project) |
 | [3528-unit-conversion-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3528-unit-conversion-i) |
 ## Knapsack Problem
@@ -654,6 +657,7 @@
 | [0994-rotting-oranges](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
