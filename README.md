@@ -882,6 +882,7 @@
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0176-second-highest-salary) |
 | [0183-customers-who-never-order](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0183-customers-who-never-order) |
 | [0577-employee-bonus](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
