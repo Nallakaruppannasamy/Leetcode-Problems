@@ -164,6 +164,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0002-add-two-numbers) |
 | [0023-merge-k-sorted-lists](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0025-reverse-nodes-in-k-group) |
 | [0142-linked-list-cycle-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
 | [0234-palindrome-linked-list](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
@@ -206,6 +207,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0010-regular-expression-matching) |
+| [0025-reverse-nodes-in-k-group](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0025-reverse-nodes-in-k-group) |
 | [0234-palindrome-linked-list](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 ## Sliding Window
 |  |
