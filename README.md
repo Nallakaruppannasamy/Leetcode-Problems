@@ -24,6 +24,7 @@
 | [0053-maximum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0075-sort-colors) |
@@ -375,6 +376,7 @@
 | [0018-4sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [0164-maximum-gap](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
@@ -517,6 +519,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0455-assign-cookies) |
 ## Heap (Priority Queue)
