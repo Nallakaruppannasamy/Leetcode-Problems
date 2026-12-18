@@ -128,6 +128,7 @@
 | [0041-first-missing-positive](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
@@ -255,6 +256,7 @@
 | [0091-decode-ways](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0125-valid-palindrome) |
+| [0127-word-ladder](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
@@ -562,6 +564,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
@@ -934,4 +937,8 @@
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0142-linked-list-cycle-ii) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
