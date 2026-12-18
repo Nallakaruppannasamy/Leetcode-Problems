@@ -100,6 +100,7 @@
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3592-inverse-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3592-inverse-coin-change) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -220,6 +221,7 @@
 | [2256-minimum-average-difference](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## String
 |  |
 | ------- |
@@ -337,6 +339,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3592-inverse-coin-change](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3592-inverse-coin-change) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -894,4 +897,8 @@
 | [0577-employee-bonus](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0577-employee-bonus) |
 | [0595-big-countries](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1683-invalid-tweets) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
