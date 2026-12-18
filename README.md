@@ -40,6 +40,7 @@
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
+| [0212-word-search-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
@@ -261,6 +262,7 @@
 | [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0208-implement-trie-prefix-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
+| [0212-word-search-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
 | [0399-evaluate-division](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0399-evaluate-division) |
@@ -690,6 +692,7 @@
 | [0064-minimum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
@@ -771,6 +774,7 @@
 | [0014-longest-common-prefix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
+| [0212-word-search-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0212-word-search-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -841,6 +845,7 @@
 | [0046-permutations](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0078-subsets) |
+| [0212-word-search-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [0257-binary-tree-paths](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
