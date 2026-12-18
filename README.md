@@ -419,6 +419,7 @@
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
@@ -580,6 +581,7 @@
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
@@ -611,6 +613,7 @@
 | [0399-evaluate-division](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
+| [0785-is-graph-bipartite](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0827-making-a-large-island) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1584-min-cost-to-connect-all-points) |
@@ -627,6 +630,7 @@
 | [0547-number-of-provinces](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0841-keys-and-rooms) |
@@ -941,4 +945,12 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0127-word-ladder) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
