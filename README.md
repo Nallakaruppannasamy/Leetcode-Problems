@@ -74,6 +74,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0704-binary-search](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0704-binary-search) |
+| [0729-my-calendar-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0729-my-calendar-i) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [0741-cherry-pickup](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0741-cherry-pickup) |
@@ -535,6 +536,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0704-binary-search) |
+| [0729-my-calendar-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0729-my-calendar-i) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
@@ -698,6 +700,7 @@
 | [0295-find-median-from-data-stream](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0355-design-twitter](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0355-design-twitter) |
+| [0729-my-calendar-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0729-my-calendar-i) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Divide and Conquer
 |  |
@@ -799,6 +802,7 @@
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0220-contains-duplicate-iii) |
+| [0729-my-calendar-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0729-my-calendar-i) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2762-continuous-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2762-continuous-subarrays) |
 ## Monotonic Queue
@@ -1004,4 +1008,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0785-is-graph-bipartite) |
+## Segment Tree
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
