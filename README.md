@@ -96,6 +96,7 @@
 | [1572-matrix-diagonal-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1572-matrix-diagonal-sum) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1584-min-cost-to-connect-all-points) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2057-smallest-index-with-equal-value](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2057-smallest-index-with-equal-value) |
@@ -281,6 +282,7 @@
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1768-merge-strings-alternately](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -322,6 +324,7 @@
 | [0567-permutation-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0838-push-dominoes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0838-push-dominoes) |
 | [1768-merge-strings-alternately](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3983-subsequence-after-one-replacement) |
