@@ -409,6 +409,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
@@ -423,6 +424,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0098-validate-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0133-clone-graph) |
@@ -462,6 +464,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
@@ -920,6 +923,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Binary Lifting
 |  |
