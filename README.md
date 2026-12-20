@@ -142,6 +142,7 @@
 | [0146-lru-cache](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0219-contains-duplicate-ii) |
@@ -268,6 +269,7 @@
 | [0127-word-ladder](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0212-word-search-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0242-valid-anagram) |
