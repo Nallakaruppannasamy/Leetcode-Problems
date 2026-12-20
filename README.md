@@ -156,6 +156,7 @@
 | [0519-random-flip-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0525-contiguous-array) |
+| [0535-encode-and-decode-tinyurl](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0560-subarray-sum-equals-k](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
@@ -280,6 +281,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
+| [0535-encode-and-decode-tinyurl](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0567-permutation-in-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0649-dota2-senate](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [0838-push-dominoes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0838-push-dominoes) |
@@ -705,6 +707,7 @@
 | [0295-find-median-from-data-stream](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0355-design-twitter](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0355-design-twitter) |
+| [0535-encode-and-decode-tinyurl](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0729-my-calendar-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0729-my-calendar-i) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Divide and Conquer
@@ -1017,4 +1020,8 @@
 |  |
 | ------- |
 | [0729-my-calendar-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0729-my-calendar-i) |
+## Hash Function
+|  |
+| ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 <!---LeetCode Topics End-->
