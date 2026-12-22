@@ -168,6 +168,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3923-minimum-generations-to-target-point](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3923-minimum-generations-to-target-point) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
 ## Linked List
@@ -297,6 +298,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3983-subsequence-after-one-replacement) |
@@ -411,6 +413,7 @@
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Tree
@@ -505,6 +508,7 @@
 | [1488-avoid-flood-in-the-city](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1488-avoid-flood-in-the-city) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -556,6 +560,7 @@
 | [0561-array-partition](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0561-array-partition) |
 | [1054-distant-barcodes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1054-distant-barcodes) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
