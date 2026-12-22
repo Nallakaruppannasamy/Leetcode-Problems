@@ -294,6 +294,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
@@ -376,6 +377,7 @@
 | [0838-push-dominoes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0838-push-dominoes) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [1425-constrained-subsequence-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1425-constrained-subsequence-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2585-number-of-ways-to-earn-points) |
