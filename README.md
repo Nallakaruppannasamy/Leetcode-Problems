@@ -124,6 +124,7 @@
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3948-lexicographically-maximum-mex-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -253,6 +254,7 @@
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
