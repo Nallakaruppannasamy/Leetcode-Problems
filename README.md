@@ -206,6 +206,7 @@
 | [0519-random-flip-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -472,6 +473,7 @@
 | [0437-path-sum-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0437-path-sum-iii) |
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [0547-number-of-provinces](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
@@ -655,6 +657,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0514-freedom-trail](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0514-freedom-trail) |
 | [0547-number-of-provinces](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0733-flood-fill) |
@@ -860,6 +863,7 @@
 | [0260-single-number-iii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0338-counting-bits) |
 | [0401-binary-watch](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Data Stream
