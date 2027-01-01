@@ -200,6 +200,7 @@
 | [0149-max-points-on-a-line](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0149-max-points-on-a-line) |
 | [0204-count-primes](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0447-number-of-boomerangs](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0447-number-of-boomerangs) |
 | [0519-random-flip-matrix](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0519-random-flip-matrix) |
@@ -1052,4 +1053,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0278-first-bad-version) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
