@@ -561,6 +561,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0704-binary-search) |
@@ -1047,4 +1048,8 @@
 |  |
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0535-encode-and-decode-tinyurl) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nallakaruppannasamy/Leetcode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
